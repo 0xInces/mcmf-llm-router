@@ -1,0 +1,13 @@
+{
+  "name": "free-model-aggregator-01-verssx",
+  "version": "0.1.0",
+  "description": "SSP Min-Cost Max-Flow Dual-Lambda AI Model Aggregator",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types main.ts"
+  }
+}
