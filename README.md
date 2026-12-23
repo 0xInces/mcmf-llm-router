@@ -1,4 +1,4 @@
-# free-model-aggregator-01 — Min-Cost Max-Flow Dual-Simplex Model Router
+# mcmf-llm-router — Min-Cost Max-Flow Dual-Simplex Model Router
 
 Deterministic LLM request router built around a min-cost max-flow dual-simplex solver (`McmfFlowRouter`) in TypeScript.
 
